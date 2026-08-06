@@ -1,16 +1,20 @@
-## Hi there 👋
+Hey, I'm Harshini
+[My GitHub](https://github.com/harshinimareddy)
+[LinkedIn](https://www.linkedin.com/in/harshinimareddy/)
 
-<!--
-**harshinimareddy/harshinimareddy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software engineer focused on backend and platform systems. Previously worked at PayPal, Intrado. I work with Java, Spring Boot, testing frameworks, distributed systems, and cloud-native tooling, and I am building a steady open-source contribution track across reliable services, developer tooling, and infrastructure.
 
-Here are some ideas to get you started:
+Contributing to
+Java backend systems - Spring Boot services, API design, validation, and maintainable service boundaries
+Testing ecosystems - JUnit, TestNG, integration testing, fixtures, and CI-friendly test coverage
+Event-driven platforms - Kafka workflows, message handling, retries, and observability improvements
+Caching and data paths - Redis-backed features, performance checks, and safer failure handling
+Cloud-native infrastructure - Kubernetes manifests, deployment hygiene, and configuration reviews
+Open-source maintenance - issue triage, documentation fixes, small bug fixes, and reproducible test cases
+Tech I work with
+[Java](https://www.java.com/), [Spring Boot](https://spring.io/projects/spring-boot), [JUnit](https://junit.org/junit5/), [Kafka](https://kafka.apache.org/), [Redis](https://redis.io/), and [Kubernetes](https://kubernetes.io/).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Current focus
+Finding beginner-friendly backend/platform open-source issues
+Writing small, well-tested patches with clear reproduction notes
+Improving Java service reliability through tests, observability, and documentation
