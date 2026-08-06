@@ -1,4 +1,5 @@
 Hey, I'm Harshini
+
 [My GitHub](https://github.com/harshinimareddy)
 [LinkedIn](https://www.linkedin.com/in/harshinimareddy/)
 
@@ -11,6 +12,7 @@ Event-driven platforms - Kafka workflows, message handling, retries, and observa
 Caching and data paths - Redis-backed features, performance checks, and safer failure handling
 Cloud-native infrastructure - Kubernetes manifests, deployment hygiene, and configuration reviews
 Open-source maintenance - issue triage, documentation fixes, small bug fixes, and reproducible test cases
+
 Tech I work with
 [Java](https://www.java.com/), [Spring Boot](https://spring.io/projects/spring-boot), [JUnit](https://junit.org/junit5/), [Kafka](https://kafka.apache.org/), [Redis](https://redis.io/), and [Kubernetes](https://kubernetes.io/).
 
