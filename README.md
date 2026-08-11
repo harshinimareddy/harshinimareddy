@@ -1,6 +1,6 @@
 ### Hey, I'm Harshini
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-harshinimareddy-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/harshinimareddy)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-harshinimareddy-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/hmareddy)
 
 Software engineer focused on backend and platform systems. Previously worked at [PayPal](https://www.paypal.com) and [Intrado](https://www.intrado.com). I work across Java, Spring Boot, testing frameworks, distributed systems, and cloud-native tooling, and I'm building a steady open-source contribution track across reliable services, developer tooling, and infrastructure.
 
