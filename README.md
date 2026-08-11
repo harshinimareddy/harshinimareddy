@@ -1,32 +1,29 @@
-**Hey, I'm Harshini**
+### Hey, I'm Harshini
 
-[My GitHub](https://github.com/harshinimareddy)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-harshinimareddy-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/harshinimareddy/)
 
-[LinkedIn](https://www.linkedin.com/in/harshinimareddy/)
+Software engineer focused on backend and platform systems. Previously worked at [PayPal](https://www.paypal.com) and [Intrado](https://www.intrado.com). I work across Java, Spring Boot, testing frameworks, distributed systems, and cloud-native tooling, and I'm building a steady open-source contribution track across reliable services, developer tooling, and infrastructure.
 
-Software engineer focused on backend and platform systems. Previously worked at PayPal, Intrado. I work with Java, Spring Boot, testing frameworks, distributed systems, and cloud-native tooling, and I am building a steady open-source contribution track across reliable services, developer tooling, and infrastructure.
+#### Contributing to
 
-Contributing to
+- **Java backend systems** - Spring Boot services, API design, validation, and maintainable service boundaries
+- **Testing ecosystems** - JUnit, TestNG, integration testing, fixtures, and CI-friendly test coverage
+- **Event-driven platforms** - Kafka workflows, message handling, retries, and observability improvements
+- **Caching and data paths** - Redis-backed features, performance checks, and safer failure handling
+- **Cloud-native infrastructure** - Kubernetes manifests, deployment hygiene, and configuration reviews
+- **Open-source maintenance** - issue triage, documentation fixes, small bug fixes, and reproducible test cases
 
-Java backend systems - Spring Boot services, API design, validation, and maintainable service boundaries
+#### Tech I work with
 
-Testing ecosystems - JUnit, TestNG, integration testing, fixtures, and CI-friendly test coverage
+[![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)](https://www.java.com/)
+[![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white)](https://spring.io/projects/spring-boot)
+[![JUnit](https://img.shields.io/badge/JUnit-25A162?style=flat&logo=junit5&logoColor=white)](https://junit.org/junit5/)
+[![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat&logo=apachekafka&logoColor=white)](https://kafka.apache.org/)
+[![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)](https://redis.io/)
+[![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)](https://kubernetes.io/)
 
-Event-driven platforms - Kafka workflows, message handling, retries, and observability improvements
+#### Current focus
 
-Caching and data paths - Redis-backed features, performance checks, and safer failure handling
-
-Cloud-native infrastructure - Kubernetes manifests, deployment hygiene, and configuration reviews
-
-Open-source maintenance - issue triage, documentation fixes, small bug fixes, and reproducible test cases
-
-Tech I work with
-[Java](https://www.java.com/), [Spring Boot](https://spring.io/projects/spring-boot), [JUnit](https://junit.org/junit5/), [Kafka](https://kafka.apache.org/), [Redis](https://redis.io/), and [Kubernetes](https://kubernetes.io/).
-
-Current focus
-
-Finding beginner-friendly backend/platform open-source issues
-
-Writing small, well-tested patches with clear reproduction notes
-
-Improving Java service reliability through tests, observability, and documentation
+- Finding beginner-friendly backend/platform open-source issues
+- Writing small, well-tested patches with clear reproduction notes
+- Improving Java service reliability through tests, observability, and documentation
