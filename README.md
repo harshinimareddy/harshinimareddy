@@ -4,6 +4,11 @@
 
 Software engineer focused on backend and platform systems. Previously worked at [PayPal](https://www.paypal.com) and [Intrado](https://www.intrado.com). I work across Java, Spring Boot, testing frameworks, distributed systems, and cloud-native tooling, and I'm building a steady open-source contribution track across reliable services, developer tooling, and infrastructure.
 
+#### Contributions
+- PayGate #711 — Merged. The ACH failure email fix passed CI, including the macOS job. 
+- springdoc-openapi #3497 — Closed without merging. The maintainer fixed the bug separately for 3.3.1 and used the regression test’s approach. Maintainer comment 
+- Spoon #7037 — Open. No review yet. GitHub Actions is still awaiting maintainer approval.
+
 #### Contributing to
 
 - **Java backend systems** - Spring Boot services, API design, validation, and maintainable service boundaries
